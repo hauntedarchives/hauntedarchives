@@ -2,9 +2,11 @@
 <img src="https://komarev.com/ghpvc/?username=hauntedarchives&style=plastic&color=34f922&label=sundowners">
 </div>
 
+⠀⠀
 <div align="center">
-[color my tree!!](https://colormytree.me/2026/01M9GJ7589X5S2YE9XNGWB042F)
+color my tree!! -> https://colormytree.me/2026/01M9GJ7589X5S2YE9XNGWB042F
 </div>
+⠀⠀
 
 <div align="center"> 
 <img src="https://readme-typing-svg.demolab.com/?lines=ozo+is+that+you?+LOL+it+must+be!;hope+you+still+get+out+there+and+pwn,+so+much+fun&font=Henny+Penny&center=true&width=530&height=50&color=ffff83&duration=2850&pause=1300">
