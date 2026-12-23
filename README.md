@@ -4,7 +4,8 @@
 
 ⠀⠀
 <div align="center">
-color my tree!! -> https://colormytree.me/2026/01M9GJ7589X5S2YE9XNGWB042F
+color my tree!! -> https://colormytree.me/2026/01M9GJ7589X5S2YE9XNGWB042F </br>
+i also have this one -> https://decomytree.net/t/qwwkcqtw
 </div>
 ⠀⠀
 
