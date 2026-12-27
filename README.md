@@ -1,12 +1,6 @@
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=hauntedarchives&style=plastic&color=34f922&label=sundowners">
 </div>
-
-⠀⠀
-<div align="center">
-color my tree!! -> https://colormytree.me/2026/01M9GJ7589X5S2YE9XNGWB042F </br>
-i also have this one -> https://decomytree.net/t/qwwkcqtw
-</div>
 ⠀⠀
 
 <div align="center"> 
